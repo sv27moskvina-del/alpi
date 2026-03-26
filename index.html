@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Altay Village</title>
+    <link rel="stylesheet" href="css/style.css" type="text/css">
+    <link rel="shortcut icon" href="images/favicon.png">
+
+</head>
+
+<body>
+
+
+    <!-- Navigation -->
+    <nav class="nav" id="navbar">
+        <a href="#" class="nav-logo">Altay Village</a>
+        <ul class="nav-links">
+            <li><a href="#about">Об отеле</a></li>
+            <li><a href="#gallery">Галерея</a></li>
+            <li><a href="#features">Удобства</a></li>
+            <li><a href="#location">Расположение</a></li>
+        </ul>
+    </nav>
+
+    <!-- Hero -->
+    <section class="hero">
+        <div class="hero-bg"></div>
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <div class="hero-tag">
+                Алтай · Телецкое озеро
+            </div>
+            <h1>Отель с видом <br>на хребет Корбу</h1>
+            <p>Современный эко-отель на берегу Телецкого озера на высоте 434 метра с панорамным видом на горный хребет Корбу и водопад. Уединение, кедровый воздух и величественная тайга.</p>
+        </div>
+        <div class="scroll-indicator">
+            <span>Листайте</span>
+            <div class="arrow"></div>
+        </div>
+    </section>
+
+    <!-- Stats Bar -->
+    <div class="stats-bar">
+        <div class="stat-item">
+            <div class="stat-number">434 </div>
+            <div class="stat-label">метра над уровнем моря</div>
+        </div>
+        <div class="stat-item">
+            <div class="stat-number">120 м²</div>
+            <div class="stat-label">площадь коттеджа</div>
+        </div>
+        <div class="stat-item">
+            <div class="stat-number">2022</div>
+            <div class="stat-label">год постройки</div>
+        </div>
+        <div class="stat-item">
+            <div class="stat-number">25</div>
+            <div class="stat-label">коттеджей</div>
+        </div>
+    </div>
+
+    <!-- About Section -->
+    <section class="section" id="about">
+        <div class="about-grid">
+            <div class="about-image">
+                <img src="images/pic1.webp"
+                    alt="Altay Village">
+            </div>
+            <div class="about-text">
+                <div class="section-tag">О доме</div>
+                <h3>Аутентичный <nobr>эко-отель</nobr> у&nbsp;озера</h3>
+                <p>Отель «Altay Village Teletskoye» расположен в самом сердце Алтайского заповедника на берегу Телецкого озера — жемчужины Алтая. Это место идеального уединения и единения с природой.</p>
+                <p>Архитектура коттеджей сочетает современный минимализм с экологичными материалами: лиственница, кедр и панорамное остекление. Интерьеры выполнены в стиле «апгрейднутая изба» с элементами ручной работы местных мастеров.</p>
+                <div class="about-features">
+                    <div class="about-feature">
+                        <div class="icon">🌲</div>
+                        <span>Натуральное дерево</span>
+                    </div>
+                    <div class="about-feature">
+                        <div class="icon">🔥</div>
+                        <span>Камин</span>
+                    </div>
+                    <div class="about-feature">
+                        <div class="icon">🏔️</div>
+                        <span>Вид на Белуху</span>
+                    </div>
+                    <div class="about-feature">
+                        <div class="icon">🧖</div>
+                        <span>Кедровая баня</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="gallery-section" id="gallery">
+        <div class="section-header">
+            <div class="section-tag">Галерея</div>
+            <h2 class="section-title">Красота в каждом кадре</h2>
+            <p class="section-subtitle">Отдохните от городской суеты</p>
+        </div>
+        <div class="gallery-grid">
+            <div class="gallery-item" onclick="openLightbox(this)">
+                <img src="images/pic2.webp"
+                    alt="Вилла на берегу Телецкого озера">
+                <div class="gallery-overlay"><span>Вилла на берегу Телецкого озера</span></div>
+            </div>
+            <div class="gallery-item" onclick="openLightbox(this)">
+                <img src="images/pic3.webp"
+                    alt="Altay Village зимой">
+                <div class="gallery-overlay"><span>Altay Village зимой</span></div>
+            </div>
+            <div class="gallery-item" onclick="openLightbox(this)">
+                <img src="images/pic4.webp" alt="Белуха и горное озеро">
+                <div class="gallery-overlay"><span>Белуха и горное озеро</span></div>
+            </div>
+            <div class="gallery-item" onclick="openLightbox(this)">
+                <img src="images/pic5.webp" alt="Голубые озёра Алтая">
+                <div class="gallery-overlay"><span>Голубые озёра Алтая</span></div>
+            </div>
+            <div class="gallery-item" onclick="openLightbox(this)">
+                <img src="images/pic6.webp" alt="Коттедж">
+                <div class="gallery-overlay"><span>Коттедж</span></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="section" id="features">
+        <div class="section-header">
+            <div class="section-tag">Удобства</div>
+            <h2 class="section-title">Всё для идеального отдыха в горах</h2>
+            <p class="section-subtitle">Алтайский уют в сочетании с премиальным комфортом</p>
+        </div>
+        <div class="features-grid">
+            <div class="feature-card" style="opacity: 0; transform: translateY(30px); transition: 0.6s;">
+                <div class="feature-icon">🏔️</div>
+                <h4>Панорамные виды</h4>
+                <p>Из каждого окна открывается захватывающий вид на Северо-Чуйский и Южно-Чуйский хребты, гору Белуху — высочайшую вершину Сибири.</p>
+            </div>
+            <div class="feature-card" style="opacity: 0; transform: translateY(30px); transition: 0.6s 0.1s;">
+                <div class="feature-icon">🔥</div>
+                <h4>Каменный камин</h4>
+                <p>Современный камин с панорамной топкой. Потрескивание кедровых дров и тепло огня создают неповторимую атмосферу алтайского вечера.</p>
+            </div>
+            <div class="feature-card" style="opacity: 0; transform: translateY(30px); transition: 0.6s 0.2s;">
+                <div class="feature-icon">🧖</div>
+                <h4>Кедровая баня</h4>
+                <p>Традиционная русская баня из кедра с панорамным окном на горы. После парения — выход на террасу с видом на заснеженные вершины Алтая.</p>
+            </div>
+            <div class="feature-card" style="opacity: 0; transform: translateY(30px); transition: 0.6s 0.3s;">
+                <div class="feature-icon">🍷</div>
+                <h4>Винный комната</h4>
+                <p>Коллекция российских и европейских вин в климатической комнате с постоянной температурой 12°C.</p>
+            </div>
+            <div class="feature-card" style="opacity: 0; transform: translateY(30px); transition: 0.6s 0.4s;">
+                <div class="feature-icon">🌿</div>
+                <h4>Алтайский сад</h4>
+                <p>Собственный участок с кедровыми соснами, маральником и алтайскими травами. Летом — свежие ягоды и мёд прямо с пасеки.
+                </p>
+            </div>
+            <div class="feature-card" style="opacity: 0; transform: translateY(30px); transition: 0.6s 0.5s;">
+                <div class="feature-icon">⛷️</div>
+                <h4>Горнолыжный курорт</h4>
+                <p>До горнолыжного комплекса «Манжерок»&nbsp;— 15 минут на авто. Ски-рум с подогревом снаряжения и сушкой одежды.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Location Section -->
+    <section class="location-section" id="location">
+        <div class="location-content">
+            <div class="location-text">
+                <div class="section-tag">Расположение</div>
+                <h2>Сердце Горного Алтая</h2>
+                <p>Отель расположен в одном из самых живописных регионов России — на берегу Телецкого озера. Здесь сходятся величественные горы, кристально чистые воды и древние традиции алтайского гостеприимства.</p>
+                <div class="location-details">
+                    <div class="location-detail">
+                        <div class="detail-icon">🚂</div>
+                        <h5>Транспорт</h5>
+                        <p>45 мин до аэропорта Горно-Алтайска. Прямой рейс до Москвы&nbsp;— 4&nbsp;часа, до Новосибирска&nbsp;— 1.5&nbsp;часа.</p>
+                    </div>
+                    <div class="location-detail">
+                        <div class="detail-icon">🏥</div>
+                        <h5>Инфраструктура</h5>
+                        <p>Рестораны, магазины и СПА в комплексе&nbsp;— 5&nbsp;мин пешком. Медицинский центр&nbsp;— 15&nbsp;мин.</p>
+                    </div>
+                    <div class="location-detail">
+                        <div class="detail-icon">⛷️</div>
+                        <h5>Горнолыжный курорт</h5>
+                        <p>Регион Манжерок: 30 км трасс, сезон с декабря по апрель. Фрирайд и бэккантри&nbsp;— круглый год.</p>
+                    </div>
+                    <div class="location-detail">
+                        <div class="detail-icon">🥾</div>
+                        <h5>Пешие маршруты</h5>
+                        <p>Более 500 км размеченных троп. Маршрут к водопаду Киште начинается от виллы.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="location-image">
+                <img src="images/pic7.webp"
+                    alt="Расположение">
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© <span id="year"></span> <br>Altay Village</p>
+    </footer>
+
+    <!-- Lightbox -->
+    <div class="lightbox" id="lightbox" onclick="closeLightbox()">
+        <button class="lightbox-close">✕</button>
+        <img src="" alt="Увеличенное фото" id="lightbox-img">
+    </div>
+
+    <script async="" src="js/script.js"></script>
+
+
+</body>
+
+</html>
